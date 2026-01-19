@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="../css/inscrire.css">
+</head>
+<body>
+
+<main class="auth-container">
+  <div class="auth-box">
+
+    <h1><i class="fa-solid fa-user-plus"></i> Inscription</h1>
+    <p class="auth-subtitle">
+      Créez votre compte pour passer commande
+    </p>
+
+    <form id="register-form">
+
+      <!-- Étape 1 -->
+      <div class="step active">
+        <label>
+          <i class="fa-solid fa-envelope"></i> Adresse email
+        </label>
+        <input type="email" required>
+        <button type="button" class="next">Continuer</button>
+      </div>
+
+      <!-- Étape 2 -->
+      <div class="step">
+        <label>
+          <i class="fa-solid fa-lock"></i> Mot de passe
+        </label>
+        <input type="password" id="password" required>
+
+        <label>
+          <i class="fa-solid fa-lock"></i> Confirmer
+        </label>
+        <input type="password" id="confirm-password" required>
+
+        <p id="password-feedback"></p>
+
+        <button type="button" class="next">Continuer</button>
+      </div>
+
+      <!-- Étape 3 -->
+      <div class="step">
+        <label class="checkbox">
+          <input type="checkbox" id="cgu">
+          J’accepte les <a href="#">CGU</a>
+        </label>
+
+        <button type="submit" class="btn-primary">
+          Créer mon compte
+        </button>
+      </div>
+
+    </form>
+
+
+    <p class="auth-footer">
+      Déjà un compte ?
+      <a href="./connexion.html">
+        <i class="fa-solid fa-right-to-bracket"></i> Se connecter
+      </a>
+    </p>
+
+  </div>
+</main>
+
+<script src="../js/inscrire.js"></script>
+
+</body>
+</html>

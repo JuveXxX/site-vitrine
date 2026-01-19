@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<title>Accueil | Juv</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">	
+</head>
+<body>
+	<header>
+    <h1>Boutique Mode</h1>
+    <nav>
+        <a href="#produits">Produits</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+        <a href="./panier.html" class="panier">
+		  <i class="fa-solid fa-cart-shopping"></i>
+
+		</a>
+
+            
+    </nav>
+	</header>
+	<main>
+		<section class="hero">
+		    <h2>Nouvelle collection</h2>
+		    <p>Des vêtements modernes et élégants</p>
+		    <button>
+		    	<a href="./auth/connexion.html">Découvrir</a>
+			</button>
+		</section>
+
+		<section id="produits" class="produits">
+			<h2>Nos produits</h2>
+			<div class="cartes-container">
+			    <article class="carte" data-nom="Veste moderne" data-prix="59" data-image="./images/108035.jpg">
+				  <a href="./details/vestes.html" class="product-link">
+				    <img src="./images/108035.jpg" alt="Vêtement 1">
+				    <h3>Veste moderne</h3>
+				    <p>59 €</p>
+				  </a>
+				  <button class="btn-ajouter">Ajouter au panier</button>
+				</article>
+
+
+				<article class="carte" data-nom="Jean" data-prix="45" data-image="./images/8093.jpg">
+				  <a href="./details/pantalons.html" class="product-link">
+				    <img src="./images/8093.jpg" alt="Vêtement 2">
+				    <h3>Jean</h3>
+				    <p>45 €</p>
+				  </a>
+				  <button class="btn-ajouter">Ajouter au panier</button>
+				</article>
+
+
+				<article class="carte" data-nom="Pull" data-prix="79" data-image="./images/magnifique-veste-couette-isolee-fond-blanc_787273-67981.jpg">
+				  <a href="./details/pulls.html" class="product-link">
+				    <img src="./images/magnifique-veste-couette-isolee-fond-blanc_787273-67981.jpg" alt="Vêtement 3">
+				    <h3>Pull</h3>
+				    <p>70 €</p>
+				  </a>
+				  <button class="btn-ajouter">Ajouter au panier</button>
+				</article>
+
+
+				<article class="carte" data-nom="Chaussure de sport" data-prix="99" data-image="./images/2e649df6e7621df9f6b6f3574e8c7e8e15cfce73.jpg">
+				  <a href="./details/chaussures.html" class="product-link">
+				    <img src="./images/2e649df6e7621df9f6b6f3574e8c7e8e15cfce73.jpg" alt="Vêtement 4">
+				    <h3>Chaussure de sport</h3>
+				    <p>99 €</p>
+				  </a>
+				  <button class="btn-ajouter">Ajouter au panier</button>
+				</article>
+
+			</div>
+
+		</section>
+
+		<section id="apropos" class="apropos">
+		  <h2>À propos de nous</h2>
+		  <p>
+		    Boutique Mode est une enseigne passionnée par la mode moderne et accessible.
+		    Nous sélectionnons des vêtements tendance, de qualité, pour vous accompagner
+		    au quotidien avec style et confiance.
+		  </p>
+		</section>
+
+		<section id="localisation" class="localisation">
+		  <h2>Nous trouver</h2>
+
+		  <p>
+		    Retrouvez-nous en boutique au cœur de la ville.
+		  </p>
+
+		  <div class="map">
+		    <iframe
+		      src="https://www.google.com/maps?q=Paris&output=embed"
+		      loading="lazy"
+		      referrerpolicy="no-referrer-when-downgrade">
+		    </iframe>
+		  </div>
+		</section>
+
+		<section id="contact" class="contact">
+		  <h2>Contact</h2>
+		  
+		  <p>
+		    Une question concernant nos produits, une commande ou besoin d'un conseil ? 
+		    <strong>Contactez-nous par email</strong> ou <strong>par téléphone</strong>, nous sommes là pour vous aider !
+		  </p>
+
+		  <div class="contact-infos">
+		    <p><strong><i class="fas fa-envelope"></i> Email :</strong> <a href="mailto:contact@boutiquemode.fr">contact@boutiquemode.fr</a></p>
+		    <p><strong><i class="fas fa-phone-alt"></i> Téléphone :</strong> <a href="tel:+0123456789">01 23 45 67 89</a></p>
+		  </div>
+		</section>
+
+
+
+
+	</main>
+
+
+
+	<footer id="contact">
+	    <p>&copy; 2026 - Boutique Mode</p>
+	    <div class="socials">
+	        <i class="fa-brands fa-instagram"></i>
+	        <i class="fa-brands fa-facebook"></i>
+	    </div>
+	</footer>
+
+	<script src="./js/main.js"></script>
+
+</body>
+</html>

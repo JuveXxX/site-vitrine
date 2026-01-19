@@ -1,0 +1,208 @@
+:root {
+  --orange: #ff7a00;
+  --orange-hover: #e96f00;
+  --gray: #666;
+  --light-gray: #f4f4f4;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5ec, #ffe6d1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container principal */
+.auth-container {
+  width: 100%;
+  padding: 20px;
+}
+
+.auth-box {
+  background-color: var(--white);
+  max-width: 420px;
+  margin: auto;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Titres */
+.auth-box h1 {
+  margin-bottom: 10px;
+  color: var(--orange);
+  font-size: 1.6rem;
+}
+
+.auth-subtitle {
+  color: var(--gray);
+  margin-bottom: 25px;
+}
+
+/* Formulaire multi-étapes */
+form {
+  text-align: left;
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--orange);
+}
+
+/* Boutons */
+button, .btn-primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background-color: var(--orange);
+  color: white;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover, .btn-primary:hover {
+  background-color: var(--orange-hover);
+}
+
+/* Boutons réseaux sociaux */
+.social-login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-social {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: var(--white);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+.btn-social:hover {
+  background-color: var(--light-gray);
+}
+
+.google { border-color: #db4437; }
+.facebook { border-color: #1877f2; }
+.apple { border-color: #000; }
+
+/* Message mot de passe */
+#password-feedback {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+/* Checkbox CGU */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.checkbox a {
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.checkbox a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.auth-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.auth-footer a {
+  color: var(--orange);
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Séparateur */
+.divider {
+  margin: 25px 0;
+  position: relative;
+  text-align: center;
+}
+
+.divider span {
+  background: var(--white);
+  padding: 0 10px;
+  color: var(--gray);
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  z-index: -1;
+}
+
+/* MOBILE FIRST */
+@media (max-width: 600px) {
+  .auth-box {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  input, button, .btn-social {
+    font-size: 1rem;
+  }
+}

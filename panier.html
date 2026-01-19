@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<title>Panier | Juv</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/style.css">	
+</head>
+<body>
+	<header>
+    <h1>Boutique Mode</h1>
+    <nav>
+        <a href="./index.html#produits">Produits</a>
+        <a href="./envoie.html">Contact</a>
+        <a href="#" class="panier">
+		  <i class="fa-solid fa-cart-shopping"></i>
+
+		</a>        
+    </nav>
+	</header>
+	<main>
+	  <h1>Mon panier</h1>
+
+	  <p id="panier-vide">Votre panier est vide.</p>
+
+	  <div id="liste-panier"></div>
+
+	  <p class="info-connexion">
+		  Connectez-vous pour finaliser votre commande.
+	  </p>
+
+
+	  <p>Total : <span id="total">0 €</span></p>
+
+	  <button id="btn-payer">
+	  	<a href="./auth/connexion.html">Payer</a>
+	  </button>
+
+	</main>
+
+
+	<footer id="contact">
+	    <p>&copy; 2026 - Boutique Mode</p>
+	    <div class="socials">
+	        <i class="fa-brands fa-instagram"></i>
+	        <i class="fa-brands fa-facebook"></i>
+	    </div>
+	</footer>
+
+	<script src="js/panier.js"></script>
+	<script src="js/main.js"></script>	
+</body>
+</html>
+
+
+
+		

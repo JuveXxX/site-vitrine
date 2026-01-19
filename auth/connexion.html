@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="../css/connexion.css">
+</head>
+<body>
+
+<main class="auth-container">
+  <div class="auth-box">
+
+    <h1><i class="fa-solid fa-user"></i> Connexion</h1>
+    <p class="auth-subtitle">
+      Connectez-vous pour finaliser votre commande
+    </p>
+
+    <form>
+      <label for="email">
+        <i class="fa-solid fa-envelope"></i> Adresse email
+      </label>
+      <input
+        type="email"
+        id="email"
+        placeholder="exemple@email.com"
+        required
+      >
+
+      <label for="password">
+        <i class="fa-solid fa-lock"></i> Mot de passe
+      </label>
+      <input
+        type="password"
+        id="password"
+        placeholder="••••••••"
+        required
+      >
+
+      <div class="auth-options">
+        <a href="#" class="forgot">
+          <i class="fa-solid fa-key"></i> Mot de passe oublié ?
+        </a>
+      </div>
+
+      <button type="submit" class="btn-primary">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        Se connecter
+      </button>
+    </form>
+
+    <div class="divider">
+      <span>ou</span>
+    </div>
+
+    <div class="social-login">
+      <button class="btn-social google">
+        <i class="fa-brands fa-google"></i>
+        Continuer avec Google
+      </button>
+
+      <button class="btn-social facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+        Continuer avec Facebook
+      </button>
+
+      <button class="btn-social apple">
+        <i class="fa-brands fa-apple"></i>
+        Continuer avec Apple
+      </button>
+    </div>
+
+    <p class="auth-footer">
+      Pas encore de compte ?
+      <a href="./inscrire.html">
+        <i class="fa-solid fa-user-plus"></i> Créer un compte
+      </a>
+    </p>
+
+  </div>
+</main>
+
+</body>
+</html>
